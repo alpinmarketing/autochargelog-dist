@@ -4,10 +4,11 @@ Dieses Repository dient der öffentlichen Bereitstellung von **AutoChargeLog Pro
 
 ## 📥 Download & Installation
 
-Die aktuellste Version der App findest du immer unter **[Releases](https://github.com/alpinmarketing/autochargelog-dist/releases/latest)**.
+Dieses Repository stellt die App als **APK** für die manuelle Installation (Sideloading) bereit.
 
-1. Lade die `app-release.apk` auf dein Android-Smartphone herunter.
-2. Öffne die Datei, um die Installation zu starten.
+1. Gehe zu den **[Releases](https://github.com/alpinmarketing/autochargelog-dist/releases/latest)**.
+2. Lade die Datei `app-release.apk` herunter.
+3. Öffne die Datei auf deinem Smartphone, um die Installation zu starten.
 3. Falls gefragt, erlaube die Installation aus "unbekannten Quellen" für deinen Browser/Dateimanager.
 
 ## ✨ Features

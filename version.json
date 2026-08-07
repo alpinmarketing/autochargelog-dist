@@ -1,6 +1,6 @@
 {
-  "latest_version": "26.8.7.012",
-  "latest_build_number": 260807012,
-  "download_url": "https://github.com/alpinmarketing/autochargelog-dist/releases/download/v26.8.7.012/app-release.apk",
-  "release_notes": "Update mit neuem Paketnamen com.alpinmarketing.autochargelog und finalen Play Store Vorbereitungen."
+  "latest_version": "26.8.7.016",
+  "latest_build_number": 260807016,
+  "download_url": "https://github.com/alpinmarketing/autochargelog-dist/releases/download/v26.8.7.016/app-release.apk",
+  "release_notes": "Standardized package names and fixed R references"
 }

@@ -1,6 +1,6 @@
 {
-  "latest_version": "26.8.7.005",
-  "latest_build_number": 260807005,
-  "download_url": "https://github.com/alpinmarketing/autochargelog-dist/releases/download/v26.8.7.005/app-release.apk",
-  "release_notes": "Fix für den Sperrbildschirm und Integration des 'Wiederherstellen'-Buttons für Abonnements."
+  "latest_version": "26.8.7.011",
+  "latest_build_number": 260807011,
+  "download_url": "https://github.com/alpinmarketing/autochargelog-dist/releases/download/v26.8.7.011/app-release.apk",
+  "release_notes": "Initialer Release für den Google Play Store mit Google Play Billing Integration."
 }

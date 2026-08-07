@@ -1,6 +1,6 @@
 {
-  "latest_version": "26.8.7.022",
-  "latest_build_number": 260807022,
-  "download_url": "https://github.com/alpinmarketing/autochargelog-dist/releases/download/v26.8.7.022/app-release.apk",
-  "release_notes": "Full Modularization, Security & Coroutine Refactoring"
+  "latest_version": "26.8.7.023",
+  "latest_build_number": 260807023,
+  "download_url": "https://github.com/alpinmarketing/autochargelog-dist/releases/download/v26.8.7.023/app-release.apk",
+  "release_notes": "Beta Update: 5-Tap DevMode & Lock Overlay access"
 }

@@ -1,6 +1,6 @@
 {
-  "latest_version": "26.8.7.020",
-  "latest_build_number": 260807020,
-  "download_url": "https://github.com/alpinmarketing/autochargelog-dist/releases/download/v26.8.7.020/app-release.apk",
-  "release_notes": "Beta Update: 7-Day Trial, Tester Recruitment UI & DevMode protection"
+  "latest_version": "26.8.7.021",
+  "latest_build_number": 260807021,
+  "download_url": "https://github.com/alpinmarketing/autochargelog-dist/releases/download/v26.8.7.021/app-release.apk",
+  "release_notes": "Optimize Trial Expired Overlay and direct Email logic"
 }

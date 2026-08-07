@@ -1,6 +1,6 @@
 {
-  "latest_version": "26.8.7.016",
-  "latest_build_number": 260807016,
-  "download_url": "https://github.com/alpinmarketing/autochargelog-dist/releases/download/v26.8.7.016/app-release.apk",
-  "release_notes": "Standardized package names and fixed R references"
+  "latest_version": "26.8.7.017",
+  "latest_build_number": 260807017,
+  "download_url": "https://github.com/alpinmarketing/autochargelog-dist/releases/download/v26.8.7.017/app-release.apk",
+  "release_notes": "Beta Update: 30-Day Trial & QR Distribution"
 }

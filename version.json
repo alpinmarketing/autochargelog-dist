@@ -1,6 +1,6 @@
 {
-  "latest_version": "26.8.7.019",
-  "latest_build_number": 260807019,
-  "download_url": "https://github.com/alpinmarketing/autochargelog-dist/releases/download/v26.8.7.019/app-release.apk",
-  "release_notes": "Bugfix: Nudge Click-through & Android 13 Optimization"
+  "latest_version": "26.8.7.020",
+  "latest_build_number": 260807020,
+  "download_url": "https://github.com/alpinmarketing/autochargelog-dist/releases/download/v26.8.7.020/app-release.apk",
+  "release_notes": "Beta Update: 7-Day Trial, Tester Recruitment UI & DevMode protection"
 }

@@ -1,6 +1,6 @@
 {
-  "latest_version": "26.8.7.018",
-  "latest_build_number": 260807018,
-  "download_url": "https://github.com/alpinmarketing/autochargelog-dist/releases/download/v26.8.7.018/app-release.apk",
-  "release_notes": "Cleanup build warnings and enforce Java 17"
+  "latest_version": "26.8.7.019",
+  "latest_build_number": 260807019,
+  "download_url": "https://github.com/alpinmarketing/autochargelog-dist/releases/download/v26.8.7.019/app-release.apk",
+  "release_notes": "Bugfix: Nudge Click-through & Android 13 Optimization"
 }

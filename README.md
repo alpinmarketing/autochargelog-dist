@@ -24,4 +24,4 @@ Unsere Datenschutzerklärung findest du [hier](https://alpinmarketing.github.io/
 AutoChargeLog Pro ist auch im **Google Play Store** verfügbar. Für eine automatische Aktualisierung und den vollen Funktionsumfang der In-App-Käufe empfehlen wir die Installation über den offiziellen Store.
 
 ---
-© 2026 Alpin Marketing
+© 2026 Ing. Christian Fohrmann

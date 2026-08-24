@@ -1,6 +1,6 @@
 {
-  "latest_version": "26.8.7.025",
-  "latest_build_number": 260807025,
-  "download_url": "https://github.com/alpinmarketing/autochargelog-dist/releases/download/v26.8.7.025/app-release.apk",
-  "release_notes": "Remove cost calculation and UI components - Fix build error"
+  "latest_version": "26.8.24.001",
+  "latest_build_number": 260824001,
+  "download_url": "https://github.com/alpinmarketing/autochargelog-dist/releases/download/v26.8.24.001/app-release.apk",
+  "release_notes": "Update QR code to point to professional landing page"
 }
